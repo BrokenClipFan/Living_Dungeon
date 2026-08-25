@@ -1,0 +1,94 @@
+.background-terrain {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 0;
+}
+
+.top-bar {
+  height: 100px;
+  width: 100%;
+
+  position: relative;
+  top: 0;
+  left: 0;
+
+  /* background-color: rgba(128, 128, 128, 0.171); */
+  padding: 20px;
+
+}
+
+.hp-container {
+  height: 50px;
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hp-bar {
+  height: 50px;
+  width: 500px;
+  z-index: 1;
+  border: solid rgb(36, 36, 36) 2px;
+
+  position: relative;
+}
+
+.hero-hp-bar{
+  background-color: greenyellow;
+  height: 100%;
+  width: 100%;
+}
+
+.enemy-hp-bar{
+  background-color: red;
+  height: 100%;
+  width: 100%;
+}
+
+.mana-container {
+  height: 30px;
+  width: 100%;
+  margin-top: 10px;
+  margin-bottom: 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
+
+.mana-bar {
+  height: 30px;
+  width: 300px;
+  background-color: aquamarine;
+
+  border: solid 2px black;
+  position: relative;
+
+}
+
+.hp-bar-value {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  font-size: 2rem;
+}
+
+.enemy-mana-value {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  font-size: 1.5rem;
+}

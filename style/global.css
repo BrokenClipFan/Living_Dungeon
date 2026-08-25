@@ -1,0 +1,20 @@
+
+@font-face {
+  font-family: 'game-font';
+  src: url('../assets/fonts/Ancient_Modern_Tales-0df8.woff') format('woff');
+  font-display: swap;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'game-font' , sans-serif;
+}
+
+.game {
+  height: 100dvh;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
